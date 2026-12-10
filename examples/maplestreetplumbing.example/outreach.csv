@@ -1,0 +1,22 @@
+id,site,page_url,tactic,client_page,contact_name,email,email_verdict,subject,body,followup1,followup2,status,sent_at,followups_sent,last_sent_at,message_id,reply_at,link_url,link_status,notes
+MSP-0001,homefixjournal.example,https://homefixjournal.example/water-heater-buying-guide/,resource gap,https://maplestreetplumbing.example/guides/tank-vs-tankless-water-heater/,Dana Reyes,dana@homefixjournal.example,safe,Your water heater guide: tankless section,"Hi Dana,
+
+Your water heater buying guide covers tank sizes well, but the tankless part stops at price. Readers usually ask next how long each lasts and whether their gas line can handle one.
+
+We wrote a side-by-side comparison that answers both, with install requirements a homeowner can check themselves:
+https://maplestreetplumbing.example/guides/tank-vs-tankless-water-heater/
+
+If it fits, would you consider linking it from that section?
+
+Thanks,
+Sam","Hi Dana, one more detail that might help: the guide includes a 3-question checklist for whether a home's venting supports tankless. Happy to send a short summary you could quote.","Hi Dana, closing the loop on this. If it's not a fit, no problem at all.",WON,2026-11-03T10:12:00,1,2026-11-08T09:40:00,,2026-11-10T14:05:00,https://homefixjournal.example/water-heater-buying-guide/,LIVE dofollow 2026-12-01,
+MSP-0002,citylandlords.example,https://citylandlords.example/winter-checklist/,local resource,https://maplestreetplumbing.example/guides/frozen-pipes-prevention/,,editor@citylandlords.example,risky,Frozen pipes step for your winter checklist,"Hi,
+
+Your landlord winter checklist mentions frozen pipes in one line...",...,...,SENT,2026-11-28T11:00:00,0,2026-11-28T11:00:00,,,,,catch-all domain
+MSP-0003,renterhelp.example,https://renterhelp.example/emergencies/,resource gap,https://maplestreetplumbing.example/guides/what-to-do-burst-pipe/,Lee Park,lee@renterhelp.example,safe,Burst pipe steps for renters,"Hi Lee,
+
+Your renters' emergency page covers fire and gas leaks but not water...",...,...,APPROVED,,,,,,,,
+MSP-0004,northsidenews.example,https://northsidenews.example/about/,unlinked mention,https://maplestreetplumbing.example/,,news@northsidenews.example,safe,Thanks for mentioning Maple Street Plumbing,"Hi,
+
+You quoted our owner in last week's storm story...",...,...,DRAFT,,,,,,,,
+MSP-0005,diyhubpro.example,https://diyhubpro.example/write-for-us/,guest post,,,ads@diyhubpro.example,safe,,,,,PAID-ASK,,,,,,,,asked $150 for a post; left to the user

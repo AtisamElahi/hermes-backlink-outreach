@@ -1,0 +1,1 @@
+# One domain per line. Hermes never crawls these (e.g. your own clients' sites).

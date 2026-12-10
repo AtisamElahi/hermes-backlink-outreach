@@ -1,0 +1,15 @@
+# Secrets: never commit
+.env
+*.env
+!.env.example
+
+# Real client data stays local; only examples/ is public
+clients/
+logs/
+
+# Email-checker binary (download it, see README)
+tools/bin/
+
+__pycache__/
+*.pyc
+.DS_Store
